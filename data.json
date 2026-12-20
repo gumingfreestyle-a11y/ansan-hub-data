@@ -8,11 +8,12 @@
   "scripts": [
     {
       "id": 1,
-      "name": "Checkpoint System",
-      "description": "ระบบบันทึกจุดเกิดสำหรับเกม Roblox",
+      "name": "ชื่อสคริปต์ของคุณ",
+      "description": "รายละเอียดสคริปต์",
       "version": "1.0.0",
       "category_id": 1,
-      "code": "print('Checkpoint System')",
+      "image_url": "https://cdn.phototourl.com/anon/2026-12-20-d4991d1b-f5d9-457b-986f-b7d4082cd102.jpg",
+      "code": "print('Hello World')",
       "download_url": ""
     }
   ]
