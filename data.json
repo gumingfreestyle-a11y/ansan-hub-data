@@ -2,7 +2,9 @@
   "categories": [
     {
       "id": 1,
-      "name": "Roblox Studio"
+      "name": "Roblox Studio",
+      "description": "รวมเครื่องมือและทรัพยากร Roblox Studio",
+      "image_url": "ใส่ลิงก์รูปหน้าปกหมวดหมู่ตรงนี้"
     }
   ],
   "scripts": [
@@ -12,8 +14,8 @@
       "description": "รายละเอียดสคริปต์",
       "version": "1.0.0",
       "category_id": 1,
-      "image_url": "https://i.postimg.cc/7hZ3k62p/no-Filter.jpg",
-      "code": "print('Hello World')",
+      "image_url": "ใส่ลิงก์รูปตัวอย่างสคริปต์ตรงนี้",
+      "code": "วางโค้ดสคริปต์ตรงนี้",
       "download_url": ""
     }
   ]
