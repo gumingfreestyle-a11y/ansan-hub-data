@@ -2,20 +2,20 @@
   "categories": [
     {
       "id": 1,
-      "name": "Roblox Studio",
-      "description": "รวมเครื่องมือและทรัพยากร Roblox Studio",
-      "image_url": "ใส่ลิงก์รูปหน้าปกหมวดหมู่ตรงนี้"
+      "name": "Saimai Town",
+      "description": "รวมสคริปต์เเมพ Saimai Town",
+      "image_url": "https://i.postimg.cc/7hZ3k62p/no-Filter.jpg"
     }
   ],
   "scripts": [
     {
       "id": 1,
-      "name": "Saimai Town",
+      "name": "ออโต้อีโม เพิ่มอัตราคริหัว",
       "description": "รายละเอียดสคริปต์",
       "version": "1.0.0",
       "category_id": 1,
-      "image_url": "ใส่ลิงก์รูปตัวอย่างสคริปต์ตรงนี้",
-      "code": "วางโค้ดสคริปต์ตรงนี้",
+      "image_url": "https://i.postimg.cc/Zn7cQ3C8/image.png",
+      "code": "loadstring(game:HttpGet("https://raw.githubusercontent.com/honymoon-hub/main.lua/refs/heads/main/SaimaiTown"))()",
       "download_url": ""
     }
   ]
