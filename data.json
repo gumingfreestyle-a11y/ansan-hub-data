@@ -4,7 +4,7 @@
       "id": 1,
       "name": "Saimai Town",
       "description": "เข้าร่วม discord เพื่อรับสคริปต์",
-      "image_url": "https://i.postimg.cc/7hZ3k62p/no-Filter.jpg"
+      "image_url": "https://i.postimg.cc/Zn7cQ3C8/image.png"
     }
   ],
   "scripts": [
@@ -14,7 +14,7 @@
       "description": "รายละเอียดทรัพยากรและวิธีใช้งาน",
       "version": "1.0.0",
       "category_id": 1,
-      "image_url": "https://i.postimg.cc/Zn7cQ3C8/image.png",
+      "image_url": "https://i.postimg.cc/7hZ3k62p/no-Filter.jpg",
       "discord_url": "https://discord.gg/ใส่รหัสเชิญตรงนี้"
     }
   ]
