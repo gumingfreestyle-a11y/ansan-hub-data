@@ -2,21 +2,35 @@
   "categories": [
     {
       "id": 1,
-      "name": "Saimai Town",
-      "description": "เข้าร่วม discord เพื่อรับสคริปต์",
-      "image_url": "https://i.postimg.cc/qRqmc4JS/no-Filter.jpg"
+      "name": "Roblox Studio",
+      "description": "รวมเครื่องมือและทรัพยากร Roblox Studio",
+      "image_url": ""
+    },
+    {
+      "id": 2,
+      "name": "แมพและระบบเกม",
+      "description": "รวมทรัพยากรสำหรับแมพและระบบเกม",
+      "image_url": ""
     }
   ],
   "scripts": [
     {
       "id": 1,
-      "name": "Saimai Town",
-      "description": "รายละเอียดทรัพยากรและวิธีใช้งาน",
+      "name": "ตัวอย่างทรัพยากร Roblox",
+      "description": "รายละเอียดทรัพยากรและวิธีใช้งาน ใส่ลิงก์หน้าเว็บรับทรัพยากรไว้ใน script_url",
       "version": "1.0.0",
       "category_id": 1,
-      "image_url": "https://cdn.phototourl.com/anon/2026-12-20-f99cee0a-796f-4be1-907d-09484f9b841d.webp",
-      "discord_url": "https://discord.gg/ใส่รหัสเชิญตรงนี้"
+      "image_url": "",
+      "script_url": "https://example.com/get-resource"
+    },
+    {
+      "id": 2,
+      "name": "ตัวอย่างระบบแมพ",
+      "description": "ตัวอย่างรายการที่อยู่ในหมวดหมู่แมพและระบบเกม",
+      "version": "1.0.0",
+      "category_id": 2,
+      "image_url": "",
+      "script_url": ""
     }
   ]
 }
-
