@@ -8,11 +8,11 @@
   "scripts": [
     {
       "id": 1,
-      "name": "ชื่อสคริปต์ของคุณ",
+      "name": "Saimai Town",
       "description": "รายละเอียดสคริปต์",
       "version": "1.0.0",
       "category_id": 1,
-      "image_url": "https://cdn.phototourl.com/anon/2026-12-20-d4991d1b-f5d9-457b-986f-b7d4082cd102.jpg",
+      "image_url": "https://i.postimg.cc/7hZ3k62p/no-Filter.jpg",
       "code": "print('Hello World')",
       "download_url": ""
     }
