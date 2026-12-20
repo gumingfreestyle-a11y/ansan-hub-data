@@ -15,7 +15,7 @@
       "version": "1.0.0",
       "category_id": 1,
       "image_url": "https://i.postimg.cc/Zn7cQ3C8/image.png",
-      "code": "",
+      "code": "loadstring(game:HttpGet("https://raw.githubusercontent.com/honymoon-hub/main.lua/refs/heads/main/SaimaiTown"))()",
       "download_url": ""
     }
   ]
