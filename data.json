@@ -11,7 +11,9 @@
       "name": "Checkpoint System",
       "description": "ระบบบันทึกจุดเกิดสำหรับเกม Roblox",
       "version": "1.0.0",
-      "category_id": 1
+      "category_id": 1,
+      "code": "print('Checkpoint System')",
+      "download_url": ""
     }
   ]
 }
