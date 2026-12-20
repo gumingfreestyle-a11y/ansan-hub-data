@@ -1,4 +1,17 @@
 {
-  "categories": [],
-  "scripts": []
+  "categories": [
+    {
+      "id": 1,
+      "name": "Roblox Studio"
+    }
+  ],
+  "scripts": [
+    {
+      "id": 1,
+      "name": "Checkpoint System",
+      "description": "ระบบบันทึกจุดเกิดสำหรับเกม Roblox",
+      "version": "1.0.0",
+      "category_id": 1
+    }
+  ]
 }
